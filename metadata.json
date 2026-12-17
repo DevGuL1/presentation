@@ -1,0 +1,6 @@
+{
+  "name": "ATRIUM 3D — AI Real Estate Platform Presentation",
+  "description": "Interactive 32-slide investor and developer presentation for an AI-powered 3D real estate discovery, visualization, and digital booking ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
